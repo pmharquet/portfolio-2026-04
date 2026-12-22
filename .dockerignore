@@ -1,0 +1,6 @@
+.git
+.idea
+.claude
+.env*
+dist
+node_modules
