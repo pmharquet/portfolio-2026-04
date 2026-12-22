@@ -12,3 +12,12 @@ npm install
 npm run dev      # http://localhost:5173
 npm run build    # build production → dist/
 ```
+
+## Production
+
+```bash
+docker compose up -d --build
+```
+
+L'image compile le site, puis nginx (sans root) sert `dist/` sur le port 5173.
+Pour reprendre les correctifs des images de base : `docker compose build --pull --no-cache`.
